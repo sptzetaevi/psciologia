@@ -160,6 +160,23 @@
       font-weight: bold;
     }
 
+
+    .home-link {
+      display: inline-block;
+      background: #ffffff;
+      color: #1d4ed8;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: bold;
+      margin-bottom: 18px;
+      border: 2px solid #bfdbfe;
+    }
+
+    .home-link:hover {
+      background: #eef4ff;
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
@@ -212,6 +229,7 @@
 </header>
 
 <main>
+  <a class="home-link" href="index.html">← Torna alla Home</a>
 
   <section class="intro">
     <h2>Come usare questa pagina</h2>
@@ -549,23 +567,95 @@
     </div>
   </section>
 
+  
   <section>
-    <h2>Schema finale da ricordare</h2>
+    <h2>Schema stabile per costruire il tema</h2>
     <p>
-      Per scrivere bene il tema puoi seguire sempre questo ordine:
+      Per scrivere bene il tema puoi seguire sempre questo ordine.
+      Ogni passaggio prepara quello successivo.
     </p>
 
-    <div class="schema">
-      <span class="step">Leggo il caso</span>
-      <span class="step">Individuo i bisogni</span>
-      <span class="step">Individuo le risorse</span>
-      <span class="step">Definisco gli obiettivi</span>
-      <span class="step">Progetto gli interventi</span>
-      <span class="step">Costruisco la rete</span>
-      <span class="step">Verifico</span>
-      <span class="step">Valuto</span>
+    <div class="schema-flow" aria-label="Schema con frecce per costruire il tema">
+      <div class="flow-step">
+        <div class="flow-number">1</div>
+        <div class="flow-content">
+          <strong>Leggo il caso</strong>
+          <span>Capisco chi è la persona e qual è il problema principale.</span>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-step">
+        <div class="flow-number">2</div>
+        <div class="flow-content">
+          <strong>Individuo i bisogni</strong>
+          <span>Uso la Piramide di Maslow per capire cosa manca alla persona.</span>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-step">
+        <div class="flow-number">3</div>
+        <div class="flow-content">
+          <strong>Individuo le risorse</strong>
+          <span>Cerco risorse familiari, sociali, professionali ed economiche.</span>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-step">
+        <div class="flow-number">4</div>
+        <div class="flow-content">
+          <strong>Definisco gli obiettivi</strong>
+          <span>Scrivo cosa voglio migliorare: autonomia, salute, relazioni, inclusione.</span>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-step">
+        <div class="flow-number">5</div>
+        <div class="flow-content">
+          <strong>Progetto gli interventi</strong>
+          <span>Descrivo le azioni concrete da realizzare.</span>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-step">
+        <div class="flow-number">6</div>
+        <div class="flow-content">
+          <strong>Costruisco la rete dei servizi</strong>
+          <span>Coinvolgo professionisti, famiglia, scuola, Comune e servizi territoriali.</span>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-step">
+        <div class="flow-number">7</div>
+        <div class="flow-content">
+          <strong>Faccio la verifica</strong>
+          <span>Controllo durante il percorso se gli interventi stanno funzionando.</span>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-step">
+        <div class="flow-number">8</div>
+        <div class="flow-content">
+          <strong>Faccio la valutazione finale</strong>
+          <span>Controllo i risultati raggiunti e l'efficacia del progetto.</span>
+        </div>
+      </div>
     </div>
   </section>
+
 
 </main>
 
